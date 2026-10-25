@@ -153,7 +153,7 @@ footer { border-top: 1px solid rgba(255,255,255,.06); padding-block: 2rem 2.5rem
 .foot-nav a { color: var(--muted); text-decoration: none; }
 .foot-nav a:hover { color: var(--text); }
 .foot-nav a[aria-current="page"] { color: var(--yellow); }
-.foot-note { font-size: .74rem; color: rgba(250,248,240,.34); text-align: center; margin: 0; }
+.foot-note { font-size: .74rem; color: rgba(250,248,240,.55); text-align: center; margin: 0; }
 /* "shake it!" belongs to the nav above it; the © line below stands apart. */
 .foot-nav { margin-bottom: .35rem; }
 .foot-nav + .foot-note { margin-top: 0; }
