@@ -11,10 +11,8 @@
   const PLAY_STORE_URL =
     'https://play.google.com/store/apps/details?id=app.shakesnap';
 
-  // TODO(release): set once the App Store Connect record exists, e.g.
-  // 'https://apps.apple.com/app/id1234567890'. Until then iOS visitors fall
-  // through to the homepage instead of a dead store link.
-  const APP_STORE_URL = null;
+  // No country segment: Apple opens the visitor's own storefront.
+  const APP_STORE_URL = 'https://apps.apple.com/app/id6821429198';
 
   // TODO(release): Apple's provider token (App Store Connect → App Analytics
   // → Campaigns). App Analytics only attributes a `ct` campaign when `pt` is

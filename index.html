@@ -298,19 +298,17 @@
         For iOS and Android. No subscriptions, no paywalls —
         just pure photo-sharing joy.
       </p>
-      <p class="coming-soon">Coming soon</p>
-      <!-- Store URLs are kept in sync with assets/get-app.js.
-           TODO(release): neither app is live yet, so the badges carry no href
-           (no dead or 404 click). On release add them back and drop
-           the .coming-soon line above:
-             App Store:   https://apps.apple.com/app/id…
-             Google Play: https://play.google.com/store/apps/details?id=app.shakesnap -->
+      <!-- Store URLs are kept in sync with assets/get-app.js. The App Store
+           link has no country segment, so Apple opens each visitor's own
+           storefront. -->
       <div class="badges" id="storeBadges">
-        <a class="badge badge-apple">
+        <a class="badge badge-apple"
+          href="https://apps.apple.com/app/id6821429198">
           <img src="assets/badges/app-store-en.svg"
             alt="Download on the App Store" />
         </a>
-        <a class="badge badge-play">
+        <a class="badge badge-play"
+          href="https://play.google.com/store/apps/details?id=app.shakesnap">
           <img src="assets/badges/google-play-en.png"
             alt="Get it on Google Play" />
         </a>
